@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="description" content="Data Visualization"/>
+    <meta name="keywords" content="HTML, CSS"/>
+    <meta name="author" content="Louis Peter Shonata"/>
+    <title>Project</title>
+    <link rel="stylesheet" type="text/css" href="style/styles.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3-tip/0.9.1/d3-tip.min.js"></script>
+</head>
+<body>
+    <div id="slider-container">
+        <input type="range" min="2017" max="2021" step="1" value="2017" id="year-slider">
+        <label for="year-slider">Year: <span id="current-year">2017</span></label>
+    </div>
+    <div id="chart"></div>
+    <script src="script/scriptq2.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="utf-8">
+    <!-- Load d3.js -->
+    <script src="https://d3js.org/d3.v6.js"></script>
+    <script src="https://d3js.org/d3-scale-chromatic.v1.min.js"></script>
+    <script src="https://d3js.org/d3-geo-projection.v2.min.js"></script>
+    <title>COS30045 final project</title>
+    
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+<body>
+    <div class="hero">
+        <h1 class="content"> Cancer Incidence and Death Cases in Australia</h1>
+    </div>
+    <br>
+    <div class="center">
+        <h1>Cancer Incidence and Death Cases In Australia</h1>
+        <p class="text">
+            In this visualisation, display pyramidn population chart that contain numbers and percentage of types of cancer that leading cause of mortality in Australia based from the year of 2017 until 2021. 
+            The number are measured as total death in year. The genders are chosen based on the gender given at birth.
+        </p>
+        <p class="note">
+            <b>Note:</b> hover over the bar to reveal the percentage of each cause of mortality in Australia. Use the slider to see other data from 2017, 2018, 2019, 2020, 2021.
+        </p>
+    </div>
+    <div class="center" id="legend"></div>
+    <h3>Percentage of Death by Types of Cancer in Australia</h3>
+    <h4>See What type of Cancer that cause death in Australia.</h4>
+    <div id="slider-container">
+        <input type="range" min="2017" max="2021" step="1" value="2017" id="year-slider">
+        <label for="year-slider">Year: <span id="current-year">2017</span></label>
+    </div>
+    <div id="chart"></div>
+    <script src="script/scriptq3.js"></script>
+    <br>
+    <div id="buttonroom">
+        <a href='web.html'>Home</a>
+        <br>
+        <p>Click the white box to Go Home Page</p>
+    </div>
+    
+    <p class="text">
+        The pyramid population chart based on the provided data offers a visual representation of the incidence of various types of malignant neoplasms and other related diseases across genders from 2017 to 2021. The chart is divided into sections, each representing a specific type of cancer, with separate segments for males and females. The width of each segment corresponds to the total number of cases reported for that particular cancer type and gender in a given year.
+        <br><br>
+        For instance, the segments representing malignant neoplasms of the trachea, bronchus, and lung show a wider span for males than for females, indicating a higher prevalence among males. This pattern is consistent across the years, with males consistently showing a larger portion of cases compared to females. Similarly, the segments for malignant neoplasms of the prostate are exclusively present in the male section, reflecting the gender-specific nature of this cancer.
+        <br><br>
+        Interestingly, some cancers show more balanced distributions across genders, such as malignant neoplasms of the bladder, where both male and female segments have comparable widths, suggesting a relatively similar incidence rate between the two genders. Additionally, certain cancers, like malignant neoplasms of the cervix uteri, are exclusively present in the female section, highlighting their gender-specific nature.
+        <br><br>
+        The pyramid population chart effectively illustrates the gender disparities and variations in the incidence of different types of cancers over the years, providing valuable insights into the prevalence and distribution of these diseases in the population.
+    </p>
+</body>
+<br>
+<blockquote class="blockquote blockquote-bordered">
+    <p class="text">Known to be one of the deadliest diseases worldwide, Cancer still remains to be a diseases without a definitive cure. Cancer can be caused due to genetic mutatuons, environmental factors, and lifestyle choices (Smoking, Poor diet, and lack of Physical Activity.)
+        In this website, gain insight and unravel on how many incidence and death cause by Cancer not only worldwide, but also types of cancer that Australian have to endured.</p>
+</blockquote>
+<hr>
+<footer>
+    <p>COS30045 Data Visualisation | Semester 1 2024 | Swinburne University of Technology</p>
+    <p> Designed By Louis Shonata (104493879)</p>
+</footer>
+</html>

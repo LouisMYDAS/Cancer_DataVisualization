@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="utf-8">
+    <!-- Load d3.js -->
+    <script src="https://d3js.org/d3.v6.js"></script>
+    <script src="https://d3js.org/d3-scale-chromatic.v1.min.js"></script>
+    <script src="https://d3js.org/d3-geo-projection.v2.min.js"></script>
+    <title>COS30045 final project</title>
+    
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+<body>
+    <div class="hero">
+        <h1 class="content"> Cancer Incidence and Death Cases in Australia</h1>
+    </div>
+    <br>
+    <div class="center">
+        <h1>Cancer Incidence and Death Cases In Australia</h1>
+        <p class="text">
+            In this visualisation, display stacked bar chart that contain numbers and percentage of leading cause of mortality in Australia based from the year of 2017 until 2021. 
+            The number are measured as total death in year. The genders are chosen based on the gender given at birth.
+        </p>
+        <p class="note">
+            <b>Note:</b> hover over the bar to reveal the percentage of each cause of mortality in Australia. Use the slider to see other data from 2017, 2018, 2019, 2020, 2021.
+            <b>Hover over Neoplasm / Cancer Bar to See the Details</b>
+        </p>
+    </div>
+    
+    <br>   
+    <div class="center" id="legend"></div>
+    <h3>Cause of Mortalitiy / Death in Australia</h3>
+    <h4>See Cancer's death cases compare to other causes of mortality in Australia.</h4>
+    <div id="slider-container">
+        <input type="range" min="2017" max="2021" step="1" value="2017" id="year-slider">
+        <label for="year-slider">Year: <span id="current-year">2017</span></label>
+    </div>
+    <div id="chart"></div>
+    <script src="script/scriptq2.js"></script>
+    <p class="text">
+        The stacked bar chart presents a detailed breakdown of mortality data from 2017 to 2021, segmented by gender and cause of death. Each bar in the chart represents a year, with separate sections indicating the number of deaths for each cause. The chart shows how various causes of death impact males and females differently, with some causes affecting one gender more than the other.
+        <br>
+        <br>
+        For instance, neoplasms consistently account for a significant portion of deaths, with males showing higher numbers than females each year. This trend is evident in the larger sections of the bars for males, particularly noticeable in 2021 where male deaths from neoplasms reached 28,426 compared to 22,251 for females. Similarly, diseases of the circulatory system also contribute significantly to the overall mortality, with relatively stable numbers over the years, though males again have slightly higher counts.
+        <br>
+        <br>
+        The impact of COVID-19, which appears in the data starting from 2020, adds a new dimension to the chart. It is clear that COVID-19 has a significant, though smaller, impact compared to other major causes like neoplasms and circulatory diseases. The chart also highlights notable gender-specific trends, such as the higher incidence of deaths from external causes among males and a higher prevalence of deaths from mental disorders among females. The stacked bar chart effectively illustrates these patterns and variations, providing a clear visual representation of how different health issues affect males and females over time.
+    </p>
+</body>
+<br>
+<blockquote class="blockquote blockquote-bordered">
+    <p class="text">Known to be one of the deadliest diseases worldwide, Cancer still remains to be a diseases without a definitive cure. Cancer can be caused due to genetic mutatuons, environmental factors, and lifestyle choices (Smoking, Poor diet, and lack of Physical Activity.)
+        In this website, gain insight and unravel on how many incidence and death cause by Cancer not only worldwide, but also types of cancer that Australian have to endured.</p>
+</blockquote>
+<hr>
+<footer>
+    <p>COS30045 Data Visualisation | Semester 1 2024 | Swinburne University of Technology</p>
+    <p> Designed By Louis Shonata (104493879)</p>
+</footer>
+</html>
